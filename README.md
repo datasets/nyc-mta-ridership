@@ -2,7 +2,7 @@ New York's subway carried 3.6 million riders a day on average in 2026, up from 3
 
 ## What stands out
 
-- **Ridership has risen every year since 2020.** Subway riders averaged 1.2 million a day from March to December 2020, 2.8 million in 2022, 3.3 million in 2024, 3.5 million in 2025 and 3.6 million in 2026 to 17 December. October 2026 averaged 3.9 million a day, the highest complete month since the data begins in March 2020.
+- **Subway ridership has risen every year since 2020; bus ridership has not.** Subway riders averaged 1.2 million a day from March to December 2020, 2.8 million in 2022, 3.3 million in 2024, 3.5 million in 2025 and 3.6 million in 2026 to 17 December. October 2026 averaged 3.9 million a day, the highest complete month since the data begins in March 2020. Buses carried about 1.2 million riders a day in 2023 and 1.1 million in 2024. They were back at 1.2 million in 2025, then down about 5% to 1.1 million in 2026 to 17 December.
 - **Still below 2019.** The MTA's own comparison put the subway at about 72% of a comparable pre-pandemic day on average in 2024; the busiest day since mid-March 2020 (4.7 million) is below the 5.5 million of 4 March 2020.
 - **About half a million vehicles a day enter the congestion zone.** Entries into the Congestion Relief Zone (Manhattan south of 60th Street, excluding the FDR Drive and West Side Highway) averaged about 490,000 a day in 2025 and 480,000 in 2026.
 
