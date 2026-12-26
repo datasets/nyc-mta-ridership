@@ -209,7 +209,7 @@
     {
       "name": "subway-riders-per-day",
       "title": "New York subway ridership keeps rising, to 3.9 million a day in October 2026",
-      "description": "Average subway riders per day in each month, March 2020 to November 2026. The yearly average rose from 3.3 million in 2024 to 3.5 million in 2025 and 3.6 million in 2026. The MTA put 2024 at about 72% of pre-pandemic ridership.",
+      "description": "Average subway riders per day in each month since March 2020. The yearly average rose from 3.3 million in 2024 to 3.5 million in 2025 and 3.6 million in 2026. The MTA put 2024 at about 72% of pre-pandemic ridership.",
       "resourceName": "mta-monthly",
       "specType": "plot",
       "spec": {
